@@ -1,14 +1,11 @@
 # Detección preictal específica por paciente en CHB-MIT
 
-Proyecto final para la asignatura **Aplicaciones de Soft Computing** (Universidad de Sevilla).
-
-Este repositorio contiene el código y la memoria final de un flujo de trabajo (*pipeline*) específico por paciente y libre de fugas de datos para la discriminación preictal/interictal sobre EEG de cuero cabelludo, comparando **potencia de banda relativa** (línea base), **entropía espectral** (biomarcador) y una **red neuronal convolucional compacta (estilo EEGNet)** sobre la señal cruda bajo validación dejando una crisis fuera (*Leave-One-Seizure-Out*, LOSO).
+Este repositorio contiene el código y la memoria final de un flujo de trabajo específico por paciente y libre de fugas de datos para la discriminación preictal/interictal sobre EEG de cuero cabelludo, comparando **potencia de banda relativa** (línea base), **entropía espectral** (biomarcador) y una **red neuronal convolucional compacta (estilo EEGNet)** sobre la señal cruda bajo validación dejando una crisis fuera (*Leave-One-Seizure-Out*, LOSO).
 
 ## Contenido del repositorio
 
-* `Informe_Final_EEG.pdf`: Memoria completa del proyecto con la metodología, resultados, análisis de errores y discusión. *(Ajustar el nombre al de tu archivo PDF)*.
-* `pipeline_chbmit.ipynb`: Cuaderno de Jupyter/Colab con el procesamiento completo (lectura de archivos `.edf`, filtrado, etiquetado SOP/SPH, extracción de características, entrenamiento de modelos y evaluación estadística mediante *bootstrap*). *(Ajustar al nombre real de tu notebook/script)*.
-* `report/`: Código fuente en LaTeX (`.tex`) y figuras generadas. *(Opcional, si decides subirlo)*.
+* `ProyectoASC_EEG.pdf`: Memoria completa del proyecto con la metodología, resultados, análisis de errores y discusión.
+* `proyectoasc_eeg.py`: Cuaderno de Colab con el procesamiento completo.
 
 ## Conjunto de datos
 
@@ -20,7 +17,7 @@ Los experimentos utilizan cinco pacientes (`chb01`, `chb03`, `chb06`, `chb10`, `
 
 ## Requisitos e instalación
 
-El código está desarrollado en Python 3 y ejecutado en Google Colab con aceleración GPU. Las dependencias principales son:
+El código está desarrollado en Python 3 y ejecutado en Google Colab con aceleración GPU T4. Las dependencias principales son:
 
 ```bash
 pip install mne numpy scipy pandas scikit-learn torch matplotlib
